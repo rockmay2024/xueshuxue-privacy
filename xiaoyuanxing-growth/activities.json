@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-27T06:48:06Z",
+  "updatedAt": "2026-11-30T06:48:36Z",
   "publisher": "小远行大成长公开活动库",
   "notice": "请仅录入已核验、公开可访问且仍有效的活动；活动时间、费用、预约方式以原始发布页面为准。",
   "items": [
@@ -18,7 +18,7 @@
       "sourceName": "上海博物馆官网",
       "sourceUrl": "https://www.shanghaimuseum.cn/frontend/pg/article/id/E00004238",
       "summary": "上海博物馆对话世界系列第六展。文物来自墨西哥、秘鲁的顶级文博机构，中国国内的7省文博机构的珍贵文物也并置展出，以中国视角解读美洲文明。",
-      "updatedAt": "2026-11-27T06:48:06Z"
+      "updatedAt": "2026-11-30T06:48:36Z"
     },
     {
       "id": "draft-1794272226473",
@@ -34,7 +34,7 @@
       "sourceName": "上海市文化和旅游局官网",
       "sourceUrl": "https://whlyj.sh.gov.cn/wbzx/20261030/eb43dd6984364cf298df25952ccae844.html",
       "summary": "古籍图像与版画文化主题展，可作为家庭阅读和艺术观察的参考。",
-      "updatedAt": "2026-11-27T06:48:06Z"
+      "updatedAt": "2026-11-30T06:48:36Z"
     },
     {
       "id": "draft-1795593182881",
@@ -50,7 +50,23 @@
       "sourceName": "上海市人民政府门户网站·金山区人民政府城市文化菜单",
       "sourceUrl": "https://www.shanghai.gov.cn/nw17239/20261124/4961d4d7752547529dc848d6c7eb2e69.html",
       "summary": "面向公众的宋画主题文化展览，展期尚未结束。",
-      "updatedAt": "2026-11-27T06:48:06Z"
+      "updatedAt": "2026-11-30T06:48:36Z"
+    },
+    {
+      "id": "draft-1796020112745",
+      "city": "北京",
+      "title": "“薪火‘童’行，逐梦科学”主题展架",
+      "venue": "北京城市图书馆少年儿童馆南区11架",
+      "category": "其他",
+      "dateText": "2026年10月1日—12月31日",
+      "fee": "免费",
+      "reservation": "无需预约",
+      "ageMin": 3,
+      "ageMax": 14,
+      "sourceName": "北京城市图书馆官方网站（版权所有：首都图书馆）",
+      "sourceUrl": "https://bjlib.clcn.net.cn/news/default/detail?id=4067",
+      "summary": "科学家精神主题书展，按3—6岁、6—8岁、9—14岁划分阅读层次。",
+      "updatedAt": "2026-11-30T06:48:36Z"
     },
     {
       "id": "draft-1794981515730",
@@ -66,7 +82,23 @@
       "sourceName": "北京市丰台区人民政府官网",
       "sourceUrl": "https://www.bjft.gov.cn/xwdt/jcdt/bmdt/202611/t20261115_230162.shtml",
       "summary": "包括赛车知识、反应训练、手眼协调和教练带领的驾驶制动体验。",
-      "updatedAt": "2026-11-27T06:48:06Z"
+      "updatedAt": "2026-11-30T06:48:36Z"
+    },
+    {
+      "id": "draft-1796020221048",
+      "city": "广州",
+      "title": "“绘梦空间站”（70）：绿叶行动28冬至专场《大雪》",
+      "venue": "广州少年儿童图书馆一楼绘本馆活动区域",
+      "category": "自然",
+      "dateText": "2026年12月20日10:30—11:30",
+      "fee": "免费",
+      "reservation": "官网或微信报名优先",
+      "ageMin": 5,
+      "ageMax": 55,
+      "sourceName": "广州少年儿童图书馆官方活动平台",
+      "sourceUrl": "https://hd.gzst.org.cn/action/web/integral.do?actionCmd=viewSP&id=50128580",
+      "summary": "亲子共读冬日绘本，借森林动物过冬的视角认识冬至节气，并提供冬日主题图书荐借。",
+      "updatedAt": "2026-11-30T06:48:36Z"
     },
     {
       "id": "draft-1795761956669",
@@ -82,7 +114,23 @@
       "sourceName": "广州图书馆官方活动平台",
       "sourceUrl": "https://action.gzlib.org.cn/action/web/integral.do?actionCmd=viewSP&id=50128336",
       "summary": "围绕家书主题的家庭朗读展演，邀请家长带孩子观礼。",
-      "updatedAt": "2026-11-27T06:48:06Z"
+      "updatedAt": "2026-11-30T06:48:36Z"
+    },
+    {
+      "id": "draft-1796020052111",
+      "city": "广州",
+      "title": "信息素养研学：智能体赋能千行百业转型升级的路径与价值",
+      "venue": "广州图书馆负一层2号报告厅（珠江东路4号）",
+      "category": "科学",
+      "dateText": "2026年12月12日14:30—16:00",
+      "fee": "待人工确认（官方原文未注明）",
+      "reservation": "官方平台报名",
+      "ageMin": 20,
+      "ageMax": 40,
+      "sourceName": "广州图书馆官方活动平台",
+      "sourceUrl": "https://action.gzlib.org.cn/action/web/integral.do?actionCmd=viewSP&id=50128536",
+      "summary": "广州图书馆与中国知网主办的AI智能体应用讲座，内容偏行业技术与数字化，非少儿专场。",
+      "updatedAt": "2026-11-30T06:48:36Z"
     },
     {
       "id": "draft-1795762012640",
@@ -98,7 +146,7 @@
       "sourceName": "广州图书馆官方活动平台",
       "sourceUrl": "https://action.gzlib.org.cn/action/web/integral.do?actionCmd=viewSP&id=50128197",
       "summary": "以冬日绘本中玩雪、堆雪人与保存雪球的情节开展亲子共读。",
-      "updatedAt": "2026-11-27T06:48:06Z"
+      "updatedAt": "2026-11-30T06:48:36Z"
     },
     {
       "id": "draft-1795761988295",
@@ -114,7 +162,7 @@
       "sourceName": "广州少年儿童图书馆官方活动平台",
       "sourceUrl": "https://hd.gzst.org.cn/action/web/integral.do?actionCmd=viewSP&id=50128016",
       "summary": "围绕梦想、未来职业、旅行、发明与榜样等话题进行英语交流。",
-      "updatedAt": "2026-11-27T06:48:06Z"
+      "updatedAt": "2026-11-30T06:48:36Z"
     },
     {
       "id": "draft-1795761927590",
@@ -130,7 +178,39 @@
       "sourceName": "杭州图书馆官方网站",
       "sourceUrl": "https://www.zjhzlib.cn/hdyghz/8286.htm",
       "summary": "暂无",
-      "updatedAt": "2026-11-27T06:48:06Z"
+      "updatedAt": "2026-11-30T06:48:36Z"
+    },
+    {
+      "id": "draft-1796021112061",
+      "city": "上海",
+      "title": "绳彩飞扬-花样跳绳基础教学",
+      "venue": "白玉兰开心家园",
+      "category": "运动",
+      "dateText": "2026年12月5日215:30-16:30",
+      "fee": "免费",
+      "reservation": "官方小程序报名",
+      "ageMin": 6,
+      "ageMax": 12,
+      "sourceName": "杨浦滨江妇儿之家",
+      "sourceUrl": "https://mp.weixin.qq.com/s/Ku2-27q8JMaRhInNCBrcVQ",
+      "summary": "活动招募丨杨浦滨江妇儿之家11月30日-12月6日活动",
+      "updatedAt": "2026-11-30T06:48:36Z"
+    },
+    {
+      "id": "draft-1796020085015",
+      "city": "广州",
+      "title": "“青苗实验室”（25）：少儿创客编程",
+      "venue": "广州少年儿童图书馆二楼科普馆",
+      "category": "科学",
+      "dateText": "2026年12月5日10:00—11:30",
+      "fee": "免费",
+      "reservation": "官方微信报名",
+      "ageMin": 7,
+      "ageMax": 18,
+      "sourceName": "广州少年儿童图书馆官方活动平台",
+      "sourceUrl": "https://hd.gzst.org.cn/action/web/integral.do?actionCmd=viewSP&id=50128076",
+      "summary": "以图形化编程介绍编程原理与方法，面向7—18岁少儿。",
+      "updatedAt": "2026-11-30T06:48:36Z"
     },
     {
       "id": "draft-1795593257123",
@@ -146,7 +226,7 @@
       "sourceName": "广州图书馆官方活动平台",
       "sourceUrl": "https://action.gzlib.org.cn/action/web/integral.do?actionCmd=viewSP&id=50128376",
       "summary": "结合广彩工艺观察反射、分光及光与颜料的混色差异，由广东工业大学志愿团队主讲。",
-      "updatedAt": "2026-11-27T06:48:06Z"
+      "updatedAt": "2026-11-30T06:48:36Z"
     },
     {
       "id": "draft-1795485530734",
@@ -162,7 +242,7 @@
       "sourceName": "深圳南山图书馆官方读者活动平台（官网读者活动入口核验）",
       "sourceUrl": "https://activity.nslib.cn/mb/activity/info/12126",
       "summary": "劳梓聪（Lucas）带领孩子共读女巫温妮故事，参与双语阅读。",
-      "updatedAt": "2026-11-27T06:48:06Z"
+      "updatedAt": "2026-11-30T06:48:36Z"
     },
     {
       "id": "draft-1795485505334",
@@ -178,7 +258,23 @@
       "sourceName": "深圳南山图书馆官方读者活动平台（官网读者活动入口核验）",
       "sourceUrl": "https://activity.nslib.cn/mb/activity/info/12125",
       "summary": "借助探索任务单观察公园景观、了解深圳人才故事，练习提问与记录。",
-      "updatedAt": "2026-11-27T06:48:06Z"
+      "updatedAt": "2026-11-30T06:48:36Z"
+    },
+    {
+      "id": "draft-1796021276514",
+      "city": "上海",
+      "title": "报名 | 摇一摇就亮！来图书馆亲手点亮你的第一盏科学之光！",
+      "venue": "普陀区图书馆3楼学术报告厅1（铜川路1278号）",
+      "category": "科学",
+      "dateText": "2026年12月4日（周五）15:30",
+      "fee": "免费",
+      "reservation": "官方小程序",
+      "ageMin": 6,
+      "ageMax": 10,
+      "sourceName": "上海普陀文旅",
+      "sourceUrl": "https://mp.weixin.qq.com/s/YXm9xVrI3NskgLu9jpno-g",
+      "summary": "报名 | 摇一摇就亮！来图书馆亲手点亮你的第一盏科学之光！ 普陀区图书馆 普陀区图书馆 上海普陀文旅 在小说阅读器读本章 去阅读 在公众号小说中沉浸阅读 美育大课堂 主题：“手摇发电站”科普手作体验 时间：12月4日（周五）15:30 地点：普陀区图书馆3楼学术报告厅1（铜川路1278号） 参与对象：建议6-10岁亲子家庭 转动摇柄，小灯泡竟然亮了！电从哪里来？为什么手摇就能发电？从电磁感应到今天我们随手可用的电能，科学的力量，就藏在一次次的转动与发现之中。",
+      "updatedAt": "2026-11-30T06:48:36Z"
     },
     {
       "id": "draft-1795761895181",
@@ -194,259 +290,7 @@
       "sourceName": "上海市人民政府门户网站·普陀区人民政府",
       "sourceUrl": "https://www.shanghai.gov.cn/nw17239/20261125/4ed18c0e1b7b46eea7852064a5ec70fc.html",
       "summary": "官方12月预告列明手摇发电主题科普手作",
-      "updatedAt": "2026-11-27T06:48:06Z"
-    },
-    {
-      "id": "draft-1795761840901",
-      "city": "北京",
-      "title": "童心书缘：神探追凶",
-      "venue": "北京城市图书馆少年儿童馆少儿外文图书区域",
-      "category": "其他",
-      "dateText": "2026年11月29日14:00—15:00",
-      "fee": "免费",
-      "reservation": "北京城市图书馆小程序预约",
-      "ageMin": 10,
-      "ageMax": 12,
-      "sourceName": "北京城市图书馆官方网站（版权所有：首都图书馆）",
-      "sourceUrl": "https://bjlib.clcn.net.cn/activity/default/view?id=13654",
-      "summary": "通过虚构案件搜集线索、比较证词并推理，开展儿童阅读与逻辑思考活动。",
-      "updatedAt": "2026-11-27T06:48:06Z"
-    },
-    {
-      "id": "draft-1795593233661",
-      "city": "广州",
-      "title": "“粤你童行”粤语读书会：故事里的粤语俚语",
-      "venue": "广州图书馆亲子绘本阅读馆南二楼悦读伴岛（天河区珠江东路4号）",
-      "category": "其他",
-      "dateText": "2026年11月29日10:30—11:30；10:15—10:30签到",
-      "fee": "免费",
-      "reservation": "11月24日14:00至11月28日16:00官方平台报名",
-      "ageMin": 3,
-      "ageMax": 6,
-      "sourceName": "广州图书馆官方活动平台（馆方org.cn域名及官网信息核验）",
-      "sourceUrl": "https://action.gzlib.org.cn/action/web/integral.do?actionCmd=viewSP&id=50128236",
-      "summary": "馆员以粤语改编绘本故事，讲解俚语，并安排亲子手工与成果分享。",
-      "updatedAt": "2026-11-27T06:48:06Z"
-    },
-    {
-      "id": "draft-1795485560182",
-      "city": "深圳",
-      "title": "南山有约：万物如果开口说话——熊亮画笔里的中国童话",
-      "venue": "深圳南山图书馆南二楼报告厅（南山区常兴路176号）",
-      "category": "其他",
-      "dateText": "2026年11月29日15:00—17:00",
-      "fee": "免费",
-      "reservation": "官方平台",
-      "ageMin": 6,
-      "ageMax": 10,
-      "sourceName": "深圳南山图书馆官方读者活动平台（官网读者活动入口核验）",
-      "sourceUrl": "https://activity.nslib.cn/mb/activity/info/12142",
-      "summary": "熊亮与大小读者分享中国原创绘本和东方童话，包括民间文化及自然意象。",
-      "updatedAt": "2026-11-27T06:48:06Z"
-    },
-    {
-      "id": "draft-1795485469408",
-      "city": "上海",
-      "title": "“儿童眼中的生机勃勃的地球”学生环保数字艺术作品展",
-      "venue": "静安区图书馆天目路馆（天目中路2号）2层幼儿区、3层多功能区",
-      "category": "艺术",
-      "dateText": "展期至2026年11月29日，每日09:00—16:00，周一闭馆",
-      "fee": "免费开放",
-      "reservation": "无需预约",
-      "sourceName": "上海市人民政府官网（静安区人民政府，2026年11月3日发布）",
-      "sourceUrl": "https://www.shanghai.gov.cn/nw15343/20261103/71ffe89767f64967836eb2121a9af1fd.html",
-      "summary": "展示学生用传统绘画、电脑绘画及编程动画表达自然观察与环保理念的作品。",
-      "updatedAt": "2026-11-27T06:48:06Z"
-    },
-    {
-      "id": "draft-1795416699848",
-      "city": "上海",
-      "title": "宜川公园：“宜园盛菊绽金秋，川畔汇智创普陀”菊花展示",
-      "venue": "上海宜川公园（普陀区宜川路99号）",
-      "category": "自然",
-      "dateText": "活动持续至2026年11月29日",
-      "fee": "免费",
-      "reservation": "无需预约",
-      "ageMin": 5,
-      "ageMax": 60,
-      "sourceName": "上海市人民政府官网（宝山区人民政府，2026年11月18日菊展信息更新）",
-      "sourceUrl": "https://www.shanghai.gov.cn/nw17239/20261118/663b03f091294b0cadb1f4c62fb07b9b.html",
-      "summary": "官方推荐带孩子观察菊花的公共自然与园艺展示，含传统菊艺、语音互动及3D球灯等展示内容。",
-      "updatedAt": "2026-11-27T06:48:06Z"
-    },
-    {
-      "id": "draft-1794197704322",
-      "city": "南京",
-      "title": "金陵图书馆“童·阅底色”阅读记第十课：《花木兰》（线下精读）",
-      "venue": "金陵图书馆一楼多功能厅（南京）",
-      "category": "其他",
-      "dateText": "2026年11月29日9:30—11:00",
-      "fee": "待人工确认（官方详情未注明）",
-      "reservation": "官方页面加入共读群报名",
-      "ageMin": 7,
-      "ageMax": 12,
-      "sourceName": "金陵图书馆官网",
-      "sourceUrl": "https://www.jllib.cn/hdym/hdyg/px/202611/t20261105_75999.html",
-      "summary": "由儿童阅读指导师带领的绘本精读。",
-      "updatedAt": "2026-11-27T06:48:06Z"
-    },
-    {
-      "id": "draft-1793242995881",
-      "city": "北京",
-      "title": "光影颂魂 征途永续——影像中的长征精神主题展",
-      "venue": "中国电影博物馆（北京）",
-      "category": "艺术",
-      "dateText": "2026年10月22日—11月29日；周二至周四09:00—17:00，16:30停止入馆；周五至周日及节假日开放安排以最新公告为准",
-      "fee": "免费",
-      "reservation": "通过影博之友微信公众号预约",
-      "ageMin": 10,
-      "ageMax": 60,
-      "sourceName": "北京市文物局",
-      "sourceUrl": "https://wwj.beijing.gov.cn/bjww/362679/483700/744147982/index.html",
-      "summary": "中国电影博物馆长征主题影像展映活动，展期持续至11月29日。供家庭历史文化教育活动参考，具体影片、场次、费用及适龄需在发布前核实。",
-      "updatedAt": "2026-11-27T06:48:06Z"
-    },
-    {
-      "id": "draft-1795761868384",
-      "city": "北京",
-      "title": "京城博谈·文明探源系列：指南针技术新探",
-      "venue": "北京城市图书馆文化交流区道和厅",
-      "category": "科学",
-      "dateText": "2026年11月28日10:30—12:00",
-      "fee": "免费",
-      "reservation": "官方小程序页面二维码预约",
-      "sourceName": "北京城市图书馆官方网站（版权所有：首都图书馆）",
-      "sourceUrl": "https://bjlib.clcn.net.cn/activity/default/view?id=13815",
-      "summary": "科学史研究者介绍磁石、司南与指南针的技术演变及地磁导航。",
-      "updatedAt": "2026-11-27T06:48:06Z"
-    },
-    {
-      "id": "draft-1795593066727",
-      "city": "北京",
-      "title": "童心书缘：阿布的飞天梦——敦煌壁画美育体验",
-      "venue": "北京城市图书馆少年儿童馆少儿外文图书区域",
-      "category": "艺术",
-      "dateText": "2026年11月28日14:00—15:00",
-      "fee": "免费",
-      "reservation": "北京城市图书馆”小程序预约",
-      "ageMin": 5,
-      "ageMax": 7,
-      "sourceName": "北京城市图书馆官方网站（版权所有：首都图书馆）",
-      "sourceUrl": "https://bjlib.clcn.net.cn/activity/default/view?id=13632",
-      "summary": "绘本共读结合敦煌壁画颜色、纹样认识及飞天主题手绘。",
-      "updatedAt": "2026-11-27T06:48:06Z"
-    },
-    {
-      "id": "draft-1795593041122",
-      "city": "广州",
-      "title": "“科普广图”小小建筑师：奇屋环游工坊",
-      "venue": "广州图书馆南四楼阅创空间（珠江东路4号）",
-      "category": "科学",
-      "dateText": "2026年11月28日14:30—16:00；14:15—14:30签到",
-      "fee": "免费",
-      "reservation": "官方平台报名",
-      "ageMin": 7,
-      "ageMax": 12,
-      "sourceName": "广州图书馆官方活动平台",
-      "sourceUrl": "https://action.gzlib.org.cn/action/web/integral.do?actionCmd=viewSP&id=50128318",
-      "summary": "以不同地域建筑为线索，结合模拟环游及创意搭建，探索空间、文化和居住环境的联系。",
-      "updatedAt": "2026-11-27T06:48:06Z"
-    },
-    {
-      "id": "draft-1795416842458",
-      "city": "广州",
-      "title": "一书一签梦想篇：在星海中读宇宙——从科幻叙事到文学星空",
-      "venue": "广州图书馆南三楼西区（广州市珠江东路4号）",
-      "category": "科学",
-      "dateText": "2026年11月28日19:00—20:15；签到18:45—19:00",
-      "fee": "免费",
-      "reservation": "官方活动平台报名",
-      "ageMin": 6,
-      "ageMax": 15,
-      "sourceName": "广州图书馆官方活动发布平台",
-      "sourceUrl": "https://action.gzlib.org.cn/action/web/integral.do?actionCmd=viewSP&id=50127478",
-      "summary": "由华南农业大学天文爱好者协会结合科幻、文学和星空知识开展活动，并介绍陨石；户外望远镜观测以天气允许为前提。",
-      "updatedAt": "2026-11-27T06:48:06Z"
-    },
-    {
-      "id": "draft-1795416811392",
-      "city": "广州",
-      "title": "广图研学：山河为梦，童守自然——沉浸式儿童环保剧本冒险体验活动",
-      "venue": "广州图书馆南二楼悦读伴岛（广州市珠江东路4号）",
-      "category": "自然",
-      "dateText": "2026年11月28日14:30—16:00；签到14:15—14:30",
-      "fee": "免费",
-      "reservation": "官方活动平台报名",
-      "ageMin": 7,
-      "ageMax": 10,
-      "sourceName": "广州图书馆官方活动发布平台",
-      "sourceUrl": "https://action.gzlib.org.cn/action/web/integral.do?actionCmd=viewSP&id=50127776",
-      "summary": "通过环保主题剧本、线索推理和闯关体验学习生态保护，由广州市志愿者行动指导中心及华南农业大学志愿团队带领。、】",
-      "updatedAt": "2026-11-27T06:48:06Z"
-    },
-    {
-      "id": "draft-1795416789388",
-      "city": "深圳",
-      "title": "阅见南山·探索成长：蛇口时光机——寻访蛇口开拓记忆",
-      "venue": "深圳蛇口海上世界（具体集合点及参观博物馆以主办方通知为准）",
-      "category": "其他",
-      "dateText": "2026年11月28日09:20—12:00；签到09:00—09:20",
-      "fee": "免费",
-      "reservation": "南山图书馆官方平台报名",
-      "ageMin": 7,
-      "ageMax": 12,
-      "sourceName": "深圳南山图书馆官方读者活动平台",
-      "sourceUrl": "https://activity.nslib.cn/activity/info/12089",
-      "summary": "通过蛇口海岸及博物馆行走阅读了解城市发展与开拓历史。",
-      "updatedAt": "2026-11-27T06:48:06Z"
-    },
-    {
-      "id": "draft-1795416762375",
-      "city": "深圳",
-      "title": "走进图书馆：《森林书店》绘本阅读",
-      "venue": "深圳南山图书馆一楼少儿活动室（官网地址：南山区常兴路176号）",
-      "category": "其他",
-      "dateText": "2026年11月28日15:00—16:30",
-      "fee": "免费",
-      "reservation": "官方微信小程序",
-      "ageMin": 4,
-      "ageMax": 10,
-      "sourceName": "深圳南山图书馆官方读者活动平台（官网读者活动入口可核对）",
-      "sourceUrl": "https://activity.nslib.cn/mb/activity/info/12083",
-      "summary": "由汤英祥带领阅读关于书信、等待与友谊的绘本。",
-      "updatedAt": "2026-11-27T06:48:06Z"
-    },
-    {
-      "id": "draft-1793846855900",
-      "city": "广州",
-      "title": "小樱桃阅读树·多元读书会：《A cat is better》",
-      "venue": "广州图书馆南二楼悦读伴岛（广州市珠江东路4号）",
-      "category": "自然",
-      "dateText": "2026年11月28日10:30—11:30",
-      "fee": "免费",
-      "reservation": "官方平台报名时间为11月24日10:00至11月27日17:00",
-      "ageMin": 4,
-      "ageMax": 6,
-      "sourceName": "广州图书馆官方活动发布平台",
-      "sourceUrl": "https://action.gzlib.org.cn/action/web/integral.do?actionCmd=viewSP&id=50126296",
-      "summary": "由广州图书馆馆员亭亭老师带领的英文绘本阅读活动，通过猫与狗的故事探讨相处和友谊。",
-      "updatedAt": "2026-11-27T06:48:06Z"
-    },
-    {
-      "id": "draft-1793755897890",
-      "city": "杭州",
-      "title": "杭州图书馆“成长π计划”亲子互动工坊",
-      "venue": "杭州图书馆少儿分馆三楼培训教室（杭州市曙光路75号）",
-      "category": "其他",
-      "dateText": "2026年11月22日10:30—11:30",
-      "fee": "免费",
-      "reservation": "通过微信公众号hzstlib报名",
-      "ageMin": 5,
-      "ageMax": 15,
-      "sourceName": "杭州图书馆官网",
-      "sourceUrl": "https://www.zjhzlib.cn/hdyghz/8255.htm",
-      "summary": "暂无，关注微信公众号",
-      "updatedAt": "2026-11-27T06:48:06Z"
+      "updatedAt": "2026-11-30T06:48:36Z"
     },
     {
       "id": "draft-1794272384260",
@@ -462,7 +306,7 @@
       "sourceName": "北京市文物局官网",
       "sourceUrl": "https://wwj.beijing.gov.cn/bjww/362679/483700/744156834/index.html",
       "summary": "沉浸式文化浸润：专业老师带队观展，深度解读千年木作技艺发展史、榫卯结构的古人营造智慧，认识传统木工工具，聆听鲁班与木作民俗故事，让孩子在行走展厅间读懂木作文化，感受“让文物说话”的魅力。\n\n　　亲子协同实操：采用“观展+教学+实操”三维模式，亲子携手协作。在老师手把手指导下，拆解鲁班锁、搭建古建微缩模型、制作木书签或榫卯小构件，全程无需一钉一铆，亲身解锁古法木作的精巧与神奇。\n\n　　非遗匠心传承：依托博物馆深厚的教研实力，将木作技艺与非遗文化深度融合。锻炼孩子动手能力、专注力与空间思维，家长与孩子在共同打磨拼装中体悟工匠精神，让中华传统工艺浸润童心。专属纪念意义：亲手完成的木作作品可带走，每一件都承载着冬日亲子时光与非遗记忆，成为这个十一月最温暖的成长纪念。",
-      "updatedAt": "2026-11-27T06:48:06Z"
+      "updatedAt": "2026-11-30T06:48:36Z"
     },
     {
       "id": "draft-1793937893898",
@@ -478,7 +322,7 @@
       "sourceName": "乐活虹口",
       "sourceUrl": "https://mp.weixin.qq.com/s/naCq-jTdv6lLQ1GtNdmncg",
       "summary": "周末免费LIVE活动，全是你会的歌！ 乐活虹口 在小说阅读器读本章 去阅读 在公众号小说中沉浸阅读 音乐谷水岸音乐汇 转角有歌，三河有乐 地点：上海音乐谷 时间：11月7日-12月31日，每周六14:00-16:00 上周开季首演的咖啡香、萨克斯声 还留在上海音乐谷的街巷里， 不少逛完的朋友已经在催下一场安排！ 下一场演出来了！ 11月7日（周六）14:00-16:00， 音乐谷水岸音乐汇——金曲点唱机， 就在上海音乐谷·1933老场坊北侧连廊树前！",
-      "updatedAt": "2026-11-27T06:48:06Z"
+      "updatedAt": "2026-11-30T06:48:36Z"
     },
     {
       "id": "draft-1792816240150",
@@ -494,7 +338,7 @@
       "sourceName": "碧云BAM",
       "sourceUrl": "https://mp.weixin.qq.com/s/X0sbkPvUNnoAbDDXVaPcyA",
       "summary": "五课一期 挑战大画幅",
-      "updatedAt": "2026-11-27T06:48:06Z"
+      "updatedAt": "2026-11-30T06:48:36Z"
     }
   ]
 }
