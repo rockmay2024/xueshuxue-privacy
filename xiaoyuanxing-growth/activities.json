@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T02:29:03Z",
+  "updatedAt": "2026-12-04T02:49:22Z",
   "publisher": "小远行大成长公开活动库",
   "notice": "请仅录入已核验、公开可访问且仍有效的活动；活动时间、费用、预约方式以原始发布页面为准。",
   "items": [
@@ -18,7 +18,7 @@
       "sourceName": "上海博物馆官网",
       "sourceUrl": "https://www.shanghaimuseum.cn/frontend/pg/article/id/E00004238",
       "summary": "上海博物馆对话世界系列第六展。文物来自墨西哥、秘鲁的顶级文博机构，中国国内的7省文博机构的珍贵文物也并置展出，以中国视角解读美洲文明。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1796349759062",
@@ -34,7 +34,7 @@
       "sourceName": "北京市文物局",
       "sourceUrl": "https://wwj.beijing.gov.cn/bjww/362679/483700/2026120210425519244/index.html",
       "summary": "与新华网合作策划《星途寻钥》VR大空间沉浸式体验项目。依托我国航天发展历程，观众戴上VR设备即可化身“实习驾驶员”，在约20分钟的沉浸式体验中开启时空穿越，回溯中国航天70年发展征程，在体验之中感受中国航天的辉煌历程，收获独属于星海的荣耀。\n以天象事件为核心，结合现场影像、轨道推演、科学资料与陨石实物标本，带领观众认识火流星、理解目击陨石的科学内涵。了解流星体从星际漫游到陨落地球的全过程，读懂目击陨石稀缺的科研价值，厘清大众常见的认知疑问，理性看待这场来自宇宙的邂逅。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1794272226473",
@@ -50,7 +50,7 @@
       "sourceName": "上海市文化和旅游局官网",
       "sourceUrl": "https://whlyj.sh.gov.cn/wbzx/20261030/eb43dd6984364cf298df25952ccae844.html",
       "summary": "古籍图像与版画文化主题展，可作为家庭阅读和艺术观察的参考。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1795593182881",
@@ -66,7 +66,7 @@
       "sourceName": "上海市人民政府门户网站·金山区人民政府城市文化菜单",
       "sourceUrl": "https://www.shanghai.gov.cn/nw17239/20261124/4961d4d7752547529dc848d6c7eb2e69.html",
       "summary": "面向公众的宋画主题文化展览，展期尚未结束。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1796350092805",
@@ -82,7 +82,7 @@
       "sourceName": "广州图书馆官方活动预约页",
       "sourceUrl": "https://action.gzlib.org.cn/action/web/integral.do?actionCmd=viewSP&id=50128139",
       "summary": "通过绘本和表情模仿认识情绪，面向1—3岁儿童。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1796096422024",
@@ -98,7 +98,7 @@
       "sourceName": "武汉市人民政府门户网站（来源：长江日报）",
       "sourceUrl": "https://www.wuhan.gov.cn/sy/whyw/202609/t20260923_2852560.shtml",
       "summary": "今年晒秋活动将持续至12月31日，横跨中秋、国庆、重阳等多个节日节点，推出余夫稻田农事体验、余夫市集、古村潮玩赚银票、非遗民俗等丰富玩法，并设置古村微博物馆、家风馆、乡愁老物件馆、村史博物馆、宝鼎山等多个打卡点，供游客选择。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1796020112745",
@@ -114,7 +114,7 @@
       "sourceName": "北京城市图书馆官方网站（版权所有：首都图书馆）",
       "sourceUrl": "https://bjlib.clcn.net.cn/news/default/detail?id=4067",
       "summary": "科学家精神主题书展，按3—6岁、6—8岁、9—14岁划分阅读层次。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1794981515730",
@@ -130,7 +130,7 @@
       "sourceName": "北京市丰台区人民政府官网",
       "sourceUrl": "https://www.bjft.gov.cn/xwdt/jcdt/bmdt/202611/t20261115_230162.shtml",
       "summary": "包括赛车知识、反应训练、手眼协调和教练带领的驾驶制动体验。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1796350135234",
@@ -146,7 +146,7 @@
       "sourceName": "广州图书馆官方活动预约页",
       "sourceUrl": "https://action.gzlib.org.cn/action/web/integral.do?actionCmd=viewSP&id=50128199",
       "summary": "馆员主持绘本共读，通过故事和模仿游戏探讨动物睡眠与作息。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1796096620570",
@@ -162,7 +162,7 @@
       "sourceName": "北京市人民政府首都之窗（来源：北京文博）",
       "sourceUrl": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202611/t20261130_4960811.html",
       "summary": "展厅观察与手作实践结合，使用放大镜等工具认识矿物特征、比较硬度并完成鉴定任务。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1796096312291",
@@ -178,7 +178,7 @@
       "sourceName": "广州少年儿童图书馆官方活动平台",
       "sourceUrl": "https://hd.gzst.org.cn/action/web/integral.do?actionCmd=viewSP&id=50128037",
       "summary": "通过R组合读音、听音辨词和游戏练习自然拼读，并结合英语律动与绘本。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1796020221048",
@@ -194,7 +194,7 @@
       "sourceName": "广州少年儿童图书馆官方活动平台",
       "sourceUrl": "https://hd.gzst.org.cn/action/web/integral.do?actionCmd=viewSP&id=50128580",
       "summary": "亲子共读冬日绘本，借森林动物过冬的视角认识冬至节气，并提供冬日主题图书荐借。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1796096669112",
@@ -210,7 +210,7 @@
       "sourceName": "上海市人民政府门户网站·静安区人民政府",
       "sourceUrl": "https://www.shanghai.gov.cn/nw17239/20261130/db73343b4df24343add52610fba18735.html",
       "summary": "面向3—8岁儿童的亲子阅读品牌，以绘本共读、互动与手工展开。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1795761956669",
@@ -226,7 +226,7 @@
       "sourceName": "广州图书馆官方活动平台",
       "sourceUrl": "https://action.gzlib.org.cn/action/web/integral.do?actionCmd=viewSP&id=50128336",
       "summary": "围绕家书主题的家庭朗读展演，邀请家长带孩子观礼。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1796096592658",
@@ -242,7 +242,7 @@
       "sourceName": "深圳南山图书馆官方读者活动平台",
       "sourceUrl": "https://activity.nslib.cn/mb/activity/info/12170",
       "summary": "馆方发布的儿童阅读活动，主讲常艳。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1796096701466",
@@ -258,7 +258,7 @@
       "sourceName": "广州图书馆官方活动平台",
       "sourceUrl": "https://action.gzlib.org.cn/action/web/integral.do?actionCmd=viewSP&id=50128697",
       "summary": "围绕“冬”字的演变，结合节气、诗词和汉字创作开展阅读活动。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1796020052111",
@@ -274,7 +274,7 @@
       "sourceName": "广州图书馆官方活动平台",
       "sourceUrl": "https://action.gzlib.org.cn/action/web/integral.do?actionCmd=viewSP&id=50128536",
       "summary": "广州图书馆与中国知网主办的AI智能体应用讲座，内容偏行业技术与数字化，非少儿专场。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1795762012640",
@@ -290,7 +290,7 @@
       "sourceName": "广州图书馆官方活动平台",
       "sourceUrl": "https://action.gzlib.org.cn/action/web/integral.do?actionCmd=viewSP&id=50128197",
       "summary": "以冬日绘本中玩雪、堆雪人与保存雪球的情节开展亲子共读。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1795761988295",
@@ -306,7 +306,7 @@
       "sourceName": "广州少年儿童图书馆官方活动平台",
       "sourceUrl": "https://hd.gzst.org.cn/action/web/integral.do?actionCmd=viewSP&id=50128016",
       "summary": "围绕梦想、未来职业、旅行、发明与榜样等话题进行英语交流。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1795761927590",
@@ -322,7 +322,7 @@
       "sourceName": "杭州图书馆官方网站",
       "sourceUrl": "https://www.zjhzlib.cn/hdyghz/8286.htm",
       "summary": "暂无",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1796350166726",
@@ -338,7 +338,7 @@
       "sourceName": "广州图书馆官方活动预约页",
       "sourceUrl": "https://action.gzlib.org.cn/action/web/integral.do?actionCmd=viewSP&id=50128757",
       "summary": "官方12月1日发布，安排分龄绘本共读与搭建体验，含毛毛虫故事、弗雷达故事、显微镜模型及斗拱主题。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1796349915767",
@@ -354,7 +354,7 @@
       "sourceName": "上海市青浦区人民政府（来源：青浦文旅）",
       "sourceUrl": "https://www.shqp.gov.cn/shqp/ggfw/bmts/20261202/1409145.html",
       "summary": "区政府12月2日发布的图书馆活动日历列出该绘本故事会。原文未描述故事主题或年龄要求，不推测具体课程内容。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1796350063010",
@@ -370,7 +370,7 @@
       "sourceName": "上海市人民政府门户网站（来源：青浦区人民政府）",
       "sourceUrl": "https://www.shanghai.gov.cn/nw17239/20261201/d0c6039d123e4ec9bacc073d98bbea94.html",
       "summary": "青浦区一周活动公示列出亲子绘本故事场次。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1796349999866",
@@ -386,7 +386,7 @@
       "sourceName": "南山图书馆官方读者活动发布平台",
       "sourceUrl": "https://activity.nslib.cn/activity/info/12161",
       "summary": "亲子家庭交流走读与城市人文阅读的见闻，欢迎往期家庭及新读者。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1796096340403",
@@ -402,7 +402,7 @@
       "sourceName": "深圳南山图书馆官方读者活动平台",
       "sourceUrl": "https://activity.nslib.cn/mb/activity/info/12173",
       "summary": "使用纸板、透镜与橡皮筋组装手机VR眼镜并调试体验。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1796349959581",
@@ -418,7 +418,7 @@
       "sourceName": "天津图书馆（阅读推广部）",
       "sourceUrl": "https://www.tjl.tj.cn/ArticleContent.aspx?ChannelId=241&ID=30534",
       "summary": "大雪时节，冬意渐深。活动围绕大雪节气开展科普，向小读者们讲解雪花的小知识，带领大家利用扭扭棒自由搭配色彩、缠绕塑形，制作独一无二的雪花作品。让小读者在趣味手工体验中，感知冬日风物之美，走近二十四节气传统文化。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1796021112061",
@@ -434,7 +434,7 @@
       "sourceName": "杨浦滨江妇儿之家",
       "sourceUrl": "https://mp.weixin.qq.com/s/Ku2-27q8JMaRhInNCBrcVQ",
       "summary": "活动招募丨杨浦滨江妇儿之家11月30日-12月6日活动",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1796020085015",
@@ -450,7 +450,7 @@
       "sourceName": "广州少年儿童图书馆官方活动平台",
       "sourceUrl": "https://hd.gzst.org.cn/action/web/integral.do?actionCmd=viewSP&id=50128076",
       "summary": "以图形化编程介绍编程原理与方法，面向7—18岁少儿。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1795593257123",
@@ -466,7 +466,7 @@
       "sourceName": "广州图书馆官方活动平台",
       "sourceUrl": "https://action.gzlib.org.cn/action/web/integral.do?actionCmd=viewSP&id=50128376",
       "summary": "结合广彩工艺观察反射、分光及光与颜料的混色差异，由广东工业大学志愿团队主讲。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1795485530734",
@@ -482,7 +482,7 @@
       "sourceName": "深圳南山图书馆官方读者活动平台（官网读者活动入口核验）",
       "sourceUrl": "https://activity.nslib.cn/mb/activity/info/12126",
       "summary": "劳梓聪（Lucas）带领孩子共读女巫温妮故事，参与双语阅读。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1795485505334",
@@ -498,7 +498,7 @@
       "sourceName": "深圳南山图书馆官方读者活动平台（官网读者活动入口核验）",
       "sourceUrl": "https://activity.nslib.cn/mb/activity/info/12125",
       "summary": "借助探索任务单观察公园景观、了解深圳人才故事，练习提问与记录。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1796021276514",
@@ -514,7 +514,7 @@
       "sourceName": "上海普陀文旅",
       "sourceUrl": "https://mp.weixin.qq.com/s/YXm9xVrI3NskgLu9jpno-g",
       "summary": "报名 | 摇一摇就亮！来图书馆亲手点亮你的第一盏科学之光！ 普陀区图书馆 普陀区图书馆 上海普陀文旅 在小说阅读器读本章 去阅读 在公众号小说中沉浸阅读 美育大课堂 主题：“手摇发电站”科普手作体验 时间：12月4日（周五）15:30 地点：普陀区图书馆3楼学术报告厅1（铜川路1278号） 参与对象：建议6-10岁亲子家庭 转动摇柄，小灯泡竟然亮了！电从哪里来？为什么手摇就能发电？从电磁感应到今天我们随手可用的电能，科学的力量，就藏在一次次的转动与发现之中。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1795761895181",
@@ -530,7 +530,7 @@
       "sourceName": "上海市人民政府门户网站·普陀区人民政府",
       "sourceUrl": "https://www.shanghai.gov.cn/nw17239/20261125/4ed18c0e1b7b46eea7852064a5ec70fc.html",
       "summary": "官方12月预告列明手摇发电主题科普手作",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1794272384260",
@@ -546,7 +546,7 @@
       "sourceName": "北京市文物局官网",
       "sourceUrl": "https://wwj.beijing.gov.cn/bjww/362679/483700/744156834/index.html",
       "summary": "沉浸式文化浸润：专业老师带队观展，深度解读千年木作技艺发展史、榫卯结构的古人营造智慧，认识传统木工工具，聆听鲁班与木作民俗故事，让孩子在行走展厅间读懂木作文化，感受“让文物说话”的魅力。\n\n　　亲子协同实操：采用“观展+教学+实操”三维模式，亲子携手协作。在老师手把手指导下，拆解鲁班锁、搭建古建微缩模型、制作木书签或榫卯小构件，全程无需一钉一铆，亲身解锁古法木作的精巧与神奇。\n\n　　非遗匠心传承：依托博物馆深厚的教研实力，将木作技艺与非遗文化深度融合。锻炼孩子动手能力、专注力与空间思维，家长与孩子在共同打磨拼装中体悟工匠精神，让中华传统工艺浸润童心。专属纪念意义：亲手完成的木作作品可带走，每一件都承载着冬日亲子时光与非遗记忆，成为这个十一月最温暖的成长纪念。",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1793937893898",
@@ -562,7 +562,7 @@
       "sourceName": "乐活虹口",
       "sourceUrl": "https://mp.weixin.qq.com/s/naCq-jTdv6lLQ1GtNdmncg",
       "summary": "周末免费LIVE活动，全是你会的歌！ 乐活虹口 在小说阅读器读本章 去阅读 在公众号小说中沉浸阅读 音乐谷水岸音乐汇 转角有歌，三河有乐 地点：上海音乐谷 时间：11月7日-12月31日，每周六14:00-16:00 上周开季首演的咖啡香、萨克斯声 还留在上海音乐谷的街巷里， 不少逛完的朋友已经在催下一场安排！ 下一场演出来了！ 11月7日（周六）14:00-16:00， 音乐谷水岸音乐汇——金曲点唱机， 就在上海音乐谷·1933老场坊北侧连廊树前！",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     },
     {
       "id": "draft-1792816240150",
@@ -578,7 +578,7 @@
       "sourceName": "碧云BAM",
       "sourceUrl": "https://mp.weixin.qq.com/s/X0sbkPvUNnoAbDDXVaPcyA",
       "summary": "五课一期 挑战大画幅",
-      "updatedAt": "2026-12-04T02:29:03Z"
+      "updatedAt": "2026-12-04T02:49:22Z"
     }
   ]
 }
