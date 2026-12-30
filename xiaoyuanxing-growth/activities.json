@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T01:33:26Z",
+  "updatedAt": "2026-12-30T01:09:41Z",
   "publisher": "小远行大成长公开活动库",
   "notice": "请仅录入已核验、公开可访问且仍有效的活动；活动时间、费用、预约方式以原始发布页面为准。",
   "items": [
@@ -18,7 +18,7 @@
       "sourceName": "上海博物馆官网",
       "sourceUrl": "https://www.shanghaimuseum.cn/frontend/pg/article/id/E00004238",
       "summary": "上海博物馆对话世界系列第六展。文物来自墨西哥、秘鲁的顶级文博机构，中国国内的7省文博机构的珍贵文物也并置展出，以中国视角解读美洲文明。",
-      "updatedAt": "2026-12-29T01:33:26Z"
+      "updatedAt": "2026-12-30T01:09:41Z"
     },
     {
       "id": "draft-1798351519425",
@@ -34,7 +34,7 @@
       "sourceName": "上海市文化和旅游局（来源：乐游上海）",
       "sourceUrl": "https://whlyj.sh.gov.cn/wbzx/20261209/8cf80f8d76764f15ac1d5c93d75c6da7.html",
       "summary": "汇集多家收藏机构书画作品，呈现八大山人的艺术渊源、成就与影响",
-      "updatedAt": "2026-12-29T01:33:26Z"
+      "updatedAt": "2026-12-30T01:09:41Z"
     },
     {
       "id": "draft-1796349759062",
@@ -50,7 +50,7 @@
       "sourceName": "北京市文物局",
       "sourceUrl": "https://wwj.beijing.gov.cn/bjww/362679/483700/2026120210425519244/index.html",
       "summary": "与新华网合作策划《星途寻钥》VR大空间沉浸式体验项目。依托我国航天发展历程，观众戴上VR设备即可化身“实习驾驶员”，在约20分钟的沉浸式体验中开启时空穿越，回溯中国航天70年发展征程，在体验之中感受中国航天的辉煌历程，收获独属于星海的荣耀。\n以天象事件为核心，结合现场影像、轨道推演、科学资料与陨石实物标本，带领观众认识火流星、理解目击陨石的科学内涵。了解流星体从星际漫游到陨落地球的全过程，读懂目击陨石稀缺的科研价值，厘清大众常见的认知疑问，理性看待这场来自宇宙的邂逅。",
-      "updatedAt": "2026-12-29T01:33:26Z"
+      "updatedAt": "2026-12-30T01:09:41Z"
     },
     {
       "id": "draft-1798507832605",
@@ -66,7 +66,7 @@
       "sourceName": "北京市人民政府门户网站（来源：北京西城）",
       "sourceUrl": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261224_5014521.html",
       "summary": "“三阳开泰迎新春”年画征集活动面向小读者，以羊年为主题，邀请孩子们发挥想象力，用画笔描绘对新年的祝福与期待，在色彩和创意中展现童真童趣，共迎吉祥新春。",
-      "updatedAt": "2026-12-29T01:33:26Z"
+      "updatedAt": "2026-12-30T01:09:41Z"
     },
     {
       "id": "draft-1794272226473",
@@ -82,7 +82,23 @@
       "sourceName": "上海市文化和旅游局官网",
       "sourceUrl": "https://whlyj.sh.gov.cn/wbzx/20261030/eb43dd6984364cf298df25952ccae844.html",
       "summary": "古籍图像与版画文化主题展，可作为家庭阅读和艺术观察的参考。",
-      "updatedAt": "2026-12-29T01:33:26Z"
+      "updatedAt": "2026-12-30T01:09:41Z"
+    },
+    {
+      "id": "draft-1798592871350",
+      "city": "杭州",
+      "title": "「探史·纳福」2027新年特辑活动",
+      "venue": "杭州市拱墅区岳官巷4号杭州市文史研究馆",
+      "category": "手工",
+      "dateText": "2026年12月22日—2027年2月23日（开放时间：周二至周五9:30-16:30）",
+      "fee": "免费",
+      "reservation": "无需提前预约，按场馆开放时间参与",
+      "ageMin": 5,
+      "ageMax": 60,
+      "sourceName": "杭州政协网（来源：杭州政协-杭州市文史研究馆）",
+      "sourceUrl": "https://www.hzzx.gov.cn/content/2026-12/24/content_9442169.htm",
+      "summary": "集章探史持续至2027年2月23日；描福写福1月15日开始，元宵猜谜2月15日开始。",
+      "updatedAt": "2026-12-30T01:09:41Z"
     },
     {
       "id": "draft-1795593182881",
@@ -98,7 +114,7 @@
       "sourceName": "上海市人民政府门户网站·金山区人民政府城市文化菜单",
       "sourceUrl": "https://www.shanghai.gov.cn/nw17239/20261124/4961d4d7752547529dc848d6c7eb2e69.html",
       "summary": "面向公众的宋画主题文化展览，展期尚未结束。",
-      "updatedAt": "2026-12-29T01:33:26Z"
+      "updatedAt": "2026-12-30T01:09:41Z"
     },
     {
       "id": "draft-1798507486596",
@@ -114,7 +130,7 @@
       "sourceName": "广州少年儿童图书馆官方活动平台",
       "sourceUrl": "https://hd.gzst.org.cn/action/web/integral.do?actionCmd=viewSP&id=50129776",
       "summary": "线上阅读名画与有声绘本资源",
-      "updatedAt": "2026-12-29T01:33:26Z"
+      "updatedAt": "2026-12-30T01:09:41Z"
     },
     {
       "id": "draft-1798507534142",
@@ -130,7 +146,7 @@
       "sourceName": "广州少年儿童图书馆官方活动平台",
       "sourceUrl": "https://hd.gzst.org.cn/action/web/integral.do?actionCmd=viewSP&id=50130197",
       "summary": "亲子共读春节文化绘本，限25组。",
-      "updatedAt": "2026-12-29T01:33:26Z"
+      "updatedAt": "2026-12-30T01:09:41Z"
     },
     {
       "id": "draft-1798351285652",
@@ -146,7 +162,7 @@
       "sourceName": "南山图书馆官方读者活动发布平台",
       "sourceUrl": "https://activity.nslib.cn/activity/info/12225",
       "summary": "名著导读活动，介绍柳林河岸动物的生活与友谊。",
-      "updatedAt": "2026-12-29T01:33:26Z"
+      "updatedAt": "2026-12-30T01:09:41Z"
     },
     {
       "id": "draft-1798351243290",
@@ -162,7 +178,7 @@
       "sourceName": "广州图书馆官方活动发布平台",
       "sourceUrl": "https://action.gzlib.org.cn/action/web/integral.do?actionCmd=viewSP&id=50129597",
       "summary": "了解小寒节气，学习衍纸卷纸技法并制作节气手抄报。",
-      "updatedAt": "2026-12-29T01:33:26Z"
+      "updatedAt": "2026-12-30T01:09:41Z"
     },
     {
       "id": "draft-1798507788409",
@@ -178,7 +194,7 @@
       "sourceName": "广州少年儿童图书馆官方活动发布平台",
       "sourceUrl": "https://hd.gzst.org.cn/action/web/integral.do?actionCmd=viewSP&id=50130356",
       "summary": "12月30日、31日、1月1日及5日四场2周岁儿童亲子主题活动",
-      "updatedAt": "2026-12-29T01:33:26Z"
+      "updatedAt": "2026-12-30T01:09:41Z"
     },
     {
       "id": "draft-1798351209490",
@@ -194,7 +210,23 @@
       "sourceName": "广州图书馆官方活动发布平台",
       "sourceUrl": "https://action.gzlib.org.cn/action/web/integral.do?actionCmd=viewSP&id=50129476",
       "summary": "1月1日制作小羊挂历，1月3日有画日历、彩箔贴日历手作。",
-      "updatedAt": "2026-12-29T01:33:26Z"
+      "updatedAt": "2026-12-30T01:09:41Z"
+    },
+    {
+      "id": "draft-1798592916163",
+      "city": "武汉",
+      "title": "1月2日小脚印故事吧——《癞蛤蟆与变色龙》",
+      "venue": "武汉市少年儿童图书馆5楼报告厅",
+      "category": "阅读",
+      "dateText": "2027年01月02日 10:30 至 2027年01月02日 11:30",
+      "fee": "免费",
+      "reservation": "官方微信小程序",
+      "ageMin": 5,
+      "ageMax": 10,
+      "sourceName": "武汉市少年儿童图书馆官方活动平台",
+      "sourceUrl": "https://hdgl.whst.org.cn/activity/info/22938",
+      "summary": "未来绘本故事会",
+      "updatedAt": "2026-12-30T01:09:41Z"
     },
     {
       "id": "draft-1798351321880",
@@ -210,7 +242,23 @@
       "sourceName": "南山图书馆官方读者活动发布平台",
       "sourceUrl": "https://activity.nslib.cn/activity/info/12223",
       "summary": "在绘本故事中了解冬季节气与传统民俗，原文年龄限制6—12周岁。",
-      "updatedAt": "2026-12-29T01:33:26Z"
+      "updatedAt": "2026-12-30T01:09:41Z"
+    },
+    {
+      "id": "draft-1798592740019",
+      "city": "苏州",
+      "title": "2027“阳澄湖杯”半岛迎新跑·亲子组",
+      "venue": "苏州阳澄半岛乐园（起终点）",
+      "category": "运动",
+      "dateText": "2027年1月1日（周五）9:00鸣枪起跑（分区分枪起跑）",
+      "fee": "118元/人",
+      "reservation": "苏州工业园区管理委员会官网",
+      "ageMin": 5,
+      "ageMax": 65,
+      "sourceName": "苏州工业园区管理委员会官网",
+      "sourceUrl": "https://www.sipac.gov.cn/szgyyq/jsdt/202612/2ed88106b3144c8a864b103c5d617398.shtml",
+      "summary": "亲子组要求儿童5周岁及以上，未成年人须1位成年直系亲属报名相同项目并陪同。",
+      "updatedAt": "2026-12-30T01:09:41Z"
     },
     {
       "id": "draft-1798507724901",
@@ -226,7 +274,7 @@
       "sourceName": "杭州图书馆官网（页面来源：杭州图书馆）",
       "sourceUrl": "https://www.zjhzlib.cn/hdyghz/8336.htm",
       "summary": "吉羊印福——雕版印刷迎新体验",
-      "updatedAt": "2026-12-29T01:33:26Z"
+      "updatedAt": "2026-12-30T01:09:41Z"
     },
     {
       "id": "draft-1796350092805",
@@ -242,7 +290,7 @@
       "sourceName": "广州图书馆官方活动预约页",
       "sourceUrl": "https://action.gzlib.org.cn/action/web/integral.do?actionCmd=viewSP&id=50128139",
       "summary": "通过绘本和表情模仿认识情绪，面向1—3岁儿童。",
-      "updatedAt": "2026-12-29T01:33:26Z"
+      "updatedAt": "2026-12-30T01:09:41Z"
     },
     {
       "id": "draft-1796096422024",
@@ -258,7 +306,7 @@
       "sourceName": "武汉市人民政府门户网站（来源：长江日报）",
       "sourceUrl": "https://www.wuhan.gov.cn/sy/whyw/202609/t20260923_2852560.shtml",
       "summary": "今年晒秋活动将持续至12月31日，横跨中秋、国庆、重阳等多个节日节点，推出余夫稻田农事体验、余夫市集、古村潮玩赚银票、非遗民俗等丰富玩法，并设置古村微博物馆、家风馆、乡愁老物件馆、村史博物馆、宝鼎山等多个打卡点，供游客选择。",
-      "updatedAt": "2026-12-29T01:33:26Z"
+      "updatedAt": "2026-12-30T01:09:41Z"
     },
     {
       "id": "draft-1796020112745",
@@ -274,7 +322,7 @@
       "sourceName": "北京城市图书馆官方网站（版权所有：首都图书馆）",
       "sourceUrl": "https://bjlib.clcn.net.cn/news/default/detail?id=4067",
       "summary": "科学家精神主题书展，按3—6岁、6—8岁、9—14岁划分阅读层次。",
-      "updatedAt": "2026-12-29T01:33:26Z"
+      "updatedAt": "2026-12-30T01:09:41Z"
     },
     {
       "id": "draft-1798507880524",
@@ -290,7 +338,7 @@
       "sourceName": "天津图书馆官方网站·近期活动预告",
       "sourceUrl": "https://www.tjl.tj.cn/ArticleContent.aspx?ChannelId=241&ID=30331",
       "summary": "综合运用虚拟现实、大空间定位追踪、实时渲染等新型技术，打造“公共图书馆+科技+创新”完美融合的创新智慧空间，知识性与科技范十足。读者仅需戴上智能头显设备，就能够走进知识的世界，游戏般身临其境地探索浩瀚馆藏资源中蕴含的智慧和文化，身临其境开始一场神奇的丝路之旅",
-      "updatedAt": "2026-12-29T01:33:26Z"
+      "updatedAt": "2026-12-30T01:09:41Z"
     },
     {
       "id": "draft-1798507642946",
@@ -306,7 +354,7 @@
       "sourceName": "武汉市人民政府门户网站（来源：长江日报）",
       "sourceUrl": "https://www.wuhan.gov.cn/whyw/gqdt/202612/t20261224_2902451.shtml",
       "summary": "市政府跨年活动公告明确该中心元旦面向公众开放，适合亲子家庭与科技爱好者体验",
-      "updatedAt": "2026-12-29T01:33:26Z"
+      "updatedAt": "2026-12-30T01:09:41Z"
     },
     {
       "id": "draft-1792816240150",
@@ -322,7 +370,7 @@
       "sourceName": "碧云BAM",
       "sourceUrl": "https://mp.weixin.qq.com/s/X0sbkPvUNnoAbDDXVaPcyA",
       "summary": "五课一期 挑战大画幅",
-      "updatedAt": "2026-12-29T01:33:26Z"
+      "updatedAt": "2026-12-30T01:09:41Z"
     }
   ]
 }
